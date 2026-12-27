@@ -1,0 +1,42 @@
+# Runtime state
+tor_data/
+data/runs/
+data/backup/
+data/news/
+
+# Local auth state
+data/app_auth.json
+
+# Local binaries and model files
+data/tor.exe
+data/tor/
+data/models/*
+!data/models/.gitkeep
+!data/models/README.md
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs and local environment
+*.log
+.env
+.env.*
+
+# OS/editor junk
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/

@@ -1,8 +1,8 @@
-# Pakistan OSINT Threat Assessment Platform
+# Pakistan OSINT Platform
 
-## First run in five minutes once dependencies are installed
+Follow a news item from its source through multilingual filtering and relevance scoring. Review the original article alongside any local model analysis.
 
-This is the full Usmani application. The earlier presentation GUI only displayed a demonstration. Here you can collect public reporting, inspect rejected items, review scores and optionally run a local language model.
+## First run
 
 1. Follow [Installation](#installation) from the directory containing `main.py`. If you downloaded a ZIP, extract it first.
 2. Start with `python main.py`. Set a new local password. No existing password, saved news, Tor profile or user session is shipped.
